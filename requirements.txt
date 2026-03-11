@@ -1,0 +1,29 @@
+# RAG Knowledge Base - Python Dependencies
+# Based on DeepSeek + Local Embedding (BGE-M3)
+
+# 核心框架
+langchain==0.1.0
+langchain-community==0.0.10
+
+# 向量数据库
+chromadb==0.4.22
+
+# 文档处理
+pypdf==4.0.0
+python-docx==1.1.0
+
+# 本地 Embedding（免费）
+sentence-transformers==2.3.1
+
+# 配置管理
+python-dotenv==1.0.0
+
+# Web 界面
+streamlit==1.30.0
+
+# 工具
+cachetools==5.3.2
+tenacity==8.2.3
+
+# OpenAI API 兼容（用于 DeepSeek）
+openai>=1.10.0
